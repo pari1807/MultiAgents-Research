@@ -1,0 +1,20 @@
+# Resolved and installed together on Python 3.12.0 (Windows x64).
+agent-framework-core==1.26.0
+agent-framework-openai==1.18.2
+chromadb==1.5.9
+fastapi==0.163.0
+httpx==0.28.1
+openai==3.51.0
+pydantic==2.14.3
+pydantic-settings==2.16.3
+pymupdf==2.1
+pytest==9.2.0
+pytest-asyncio==1.5.0
+python-dotenv==1.2.4
+python-multipart==0.0.33
+reportlab==5.1.0
+sentence-transformers==6.3.0
+sqlalchemy==2.1.8
+streamlit==1.67.0
+tenacity==9.2.1
+uvicorn[standard]==0.54.0
